@@ -1,0 +1,146 @@
+{
+  "network": "stellar-testnet",
+  "agentAccount": "GCR6OEBRZLX7X2WNRRHY6EJOBJRI6MZQGU3YB34Y6KXADBW6HHHSTM4S",
+  "vendorAccounts": {
+    "InferenceCloud (LLM API)": "GAQ4ISQCDXBDRE7M4GFDSDPWXQJYTIY74HGOJPM3HCYNABTSO2JGPIIS",
+    "DataFeed Co (market data)": "GCG4UMNQYRYQ7H2QGYCO5IXJPMSXHC3VHDP2QJNHPILYWO7C3HXZ4X67",
+    "GPU Burst (compute)": "GCKYJWJSF2EZM2WFP6EQ53PBEVQBLW73YEV4VU7WXYZTIG7VISCL7DVO",
+    "VectorVault (storage)": "GBDV2TTSIQACMJF6GLUXLP7XHGSCV4ZOZHCSKT7AW6FXUSGN5ZY7RAMM",
+    "DocTools (OCR/parsing)": "GAWHAOE7XHZJK6NP2FR4FF543MDJFQY7YHB5HUM74HE6CKV5VMBNYVKG"
+  },
+  "budgets": {
+    "api": 60,
+    "data": 40,
+    "compute": 80,
+    "storage": 20,
+    "tools": 25
+  },
+  "entries": [
+    {
+      "date": "2026-12-21T03:16:27.797Z",
+      "category": "api",
+      "vendor": "InferenceCloud (LLM API)",
+      "reference": "inv-1042",
+      "amount": 12.5,
+      "memo": "cat:api|inv-1042",
+      "note": "LLM inference, morning research batch",
+      "status": "settled",
+      "txHash": "c963cfa0aa04f0be9cf7259379ec857217e87294f1af9e913f7bb6af5fc80958"
+    },
+    {
+      "date": "2026-12-21T03:16:31.961Z",
+      "category": "data",
+      "vendor": "DataFeed Co (market data)",
+      "reference": "sub-221",
+      "amount": 18,
+      "memo": "cat:data|sub-221",
+      "note": "market data feed, daily pass",
+      "status": "settled",
+      "txHash": "51194c0b7b7a7415edb2f0c70b99518a135464317cdc029716e6d37f74f9a1b6"
+    },
+    {
+      "date": "2026-12-21T03:16:36.186Z",
+      "category": "api",
+      "vendor": "InferenceCloud (LLM API)",
+      "reference": "inv-1043",
+      "amount": 8.25,
+      "memo": "cat:api|inv-1043",
+      "note": "embeddings for document index",
+      "status": "settled",
+      "txHash": "c173fd144ffbff2b88a1ecea797154873d2f0488a1bcdaeaecf9182ef9c03e9e"
+    },
+    {
+      "date": "2026-12-21T03:16:41.180Z",
+      "category": "compute",
+      "vendor": "GPU Burst (compute)",
+      "reference": "job-881",
+      "amount": 42,
+      "memo": "cat:compute|job-881",
+      "note": "fine-tune evaluation run",
+      "status": "settled",
+      "txHash": "18566e04264807d2e5704150443ee8218a3a818edf9a9664ee6243d0c7129c69"
+    },
+    {
+      "date": "2026-12-21T03:16:46.960Z",
+      "category": "storage",
+      "vendor": "VectorVault (storage)",
+      "reference": "stor-09",
+      "amount": 6.75,
+      "memo": "cat:storage|stor-09",
+      "note": "vector DB, monthly",
+      "status": "settled",
+      "txHash": "c2d843709df91a1d98856189cf812dd32b9719774814952b25c02d58720948b6"
+    },
+    {
+      "date": "2026-12-21T03:16:51.181Z",
+      "category": "data",
+      "vendor": "DataFeed Co (market data)",
+      "reference": "credits-7",
+      "amount": 9.5,
+      "memo": "cat:data|credits-7",
+      "note": "web search credits",
+      "status": "settled",
+      "txHash": "64d058ba0398a6684029134d52583b4dfa573788290ebd65b3720be1ff13cddb"
+    },
+    {
+      "date": "2026-12-21T03:16:56.181Z",
+      "category": "tools",
+      "vendor": "DocTools (OCR/parsing)",
+      "reference": "ocr-331",
+      "amount": 4.2,
+      "memo": "cat:tools|ocr-331",
+      "note": "PDF parsing, 400 pages",
+      "status": "settled",
+      "txHash": "bf6c138065fc04e5e01977c787250a4d58ca9a7470946d89a7aba5be02ea6487"
+    },
+    {
+      "date": "2026-12-21T03:17:01.180Z",
+      "category": "compute",
+      "vendor": "GPU Burst (compute)",
+      "reference": "job-902",
+      "amount": 21.5,
+      "memo": "cat:compute|job-902",
+      "note": "sandbox batch runs",
+      "status": "settled",
+      "txHash": "4bb1b3aa95442f9c77fcbc36e5bdadc8ab861b3faa0e2eff4c8065bc09818bcd"
+    },
+    {
+      "date": "2026-12-21T03:17:06.959Z",
+      "category": "api",
+      "vendor": "InferenceCloud (LLM API)",
+      "reference": "inv-1051",
+      "amount": 15.75,
+      "memo": "cat:api|inv-1051",
+      "note": "LLM inference, afternoon batch",
+      "status": "settled",
+      "txHash": "6b5cc1b97d5d5aaa4d135bad2cc513f4a351d626c1abf2e2952158baccc29ba3"
+    },
+    {
+      "date": "2026-12-21T03:17:11.180Z",
+      "category": "compute",
+      "vendor": "GPU Burst (compute)",
+      "reference": "job-917",
+      "amount": 25,
+      "memo": "cat:compute|job-917",
+      "note": "budget exceeded for \"compute\": spent 63.5 + 25 > cap 80 XLM",
+      "status": "blocked",
+      "txHash": null
+    },
+    {
+      "date": "2026-12-21T03:17:11.180Z",
+      "category": "compute",
+      "vendor": "GPU Burst (compute)",
+      "reference": "job-918",
+      "amount": 12,
+      "memo": "cat:compute|job-918",
+      "note": "downsized eval run that fits the cap",
+      "status": "settled",
+      "txHash": "bdffd3842e5520768b09aae3d02ca8ba6baa2e82f8060a4679098033329c4c53"
+    }
+  ],
+  "audit": {
+    "onChainEntries": 10,
+    "hashMatch": "10/10"
+  },
+  "generatedAt": "2026-12-21T03:17:17.153Z"
+}
