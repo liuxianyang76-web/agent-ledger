@@ -1,0 +1,16 @@
+{
+  "name": "agent-ledger",
+  "version": "1.0.0",
+  "description": "The expense ledger for AI agents that pay on Stellar: categorized memos, per-category budgets enforced before payment, and an accountant-ready CSV statement where every line links to Horizon.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "demo": "node src/demo.js",
+    "start": "node src/server.js",
+    "test": "node --test test/ledger.test.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
